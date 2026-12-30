@@ -10,6 +10,20 @@
 *.hwpx
 *.zip
 
+# 비밀번호, 키, Terraform 상태 파일
+.env
+*.pem
+id_ed25519
+id_rsa
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# 네트워크 캡처, DB 백업
+*.pcap
+*.pcapng
+*.sql
+
 # Obsidian 개인 설정
 .obsidian/
 .trash/
