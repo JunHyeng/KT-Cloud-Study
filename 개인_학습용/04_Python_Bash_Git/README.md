@@ -175,4 +175,4 @@ git merge feature/edit          # 합치기
 
 ## 내 노트
 
-아직 없음
+- [2026-12-31 반복문](2026-12-31_반복문.md): while 복습, for와 range, list와 for
